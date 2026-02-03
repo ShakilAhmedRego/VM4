@@ -1,0 +1,11 @@
+company_name,contact_name,email,phone,industry,location,company_size,revenue_range,capital_need
+TechVentures Inc,Sarah Johnson,sarah@techventures.com,555-0101,SaaS,CA,50-100,$5M-$10M,$500K-$1M
+GreenEnergy Solutions,Michael Chen,michael@greenenergy.com,555-0102,CleanTech,TX,100-250,$10M-$25M,$1M-$2M
+HealthTech Corp,Emily Rodriguez,emily@healthtech.com,555-0103,Healthcare,NY,25-50,$2M-$5M,$250K-$500K
+FinServe Pro,David Kim,david@finserve.com,555-0104,FinTech,IL,10-25,$1M-$2M,$100K-$250K
+DataAnalytics Hub,Jessica Wang,jessica@dataanalytics.com,555-0105,AI/ML,WA,50-100,$5M-$10M,$500K-$1M
+CloudSystems LLC,Robert Martinez,robert@cloudsystems.com,555-0106,Cloud,CA,100-250,$10M-$25M,$1M-$2M
+EduLearn Platform,Amanda Brown,amanda@edulearn.com,555-0107,EdTech,MA,25-50,$2M-$5M,$250K-$500K
+LogiTrans Solutions,James Wilson,james@logitrans.com,555-0108,Logistics,GA,50-100,$5M-$10M,$500K-$1M
+SecureNet Inc,Lisa Anderson,lisa@securenet.com,555-0109,Cybersecurity,VA,10-25,$1M-$2M,$100K-$250K
+RetailBoost Corp,Chris Taylor,chris@retailboost.com,555-0110,Retail,FL,25-50,$2M-$5M,$250K-$500K
